@@ -1,13 +1,13 @@
-# 👋 About Me
+ About Me
 
-## Who Am I?
+Who Am I?
 
-I'm Sedrack, a passionate data scientist and analytics professional dedicated to transforming raw data into meaningful insights that drive business decisions.
+I'm Sedrack, a passionate data scientist and analytics student dedicated to transforming raw data into meaningful insights that drive business decisions.
 
 ## My Background
 
-- **Education**: [Your Education/Degree]
-- **Experience**: [Years of experience in data science/analytics]
+- Education: [Degree]
+- **Experience**: [2 years experience in analysing Data, visualising and decision making]
 - **Focus Areas**: 
   - Data Analysis and Visualization
   - Business Intelligence
@@ -17,11 +17,11 @@ I'm Sedrack, a passionate data scientist and analytics professional dedicated to
 ## What I Do
 
 I specialize in:
-- 📊 **Data Analysis** - Uncovering patterns and trends in complex datasets
-- 📈 **Business Intelligence** - Creating dashboards and reports for informed decision-making
-- 🐍 **Python Programming** - Building data analysis scripts and automation tools
-- 🗄️ **SQL Development** - Designing databases and writing efficient queries
-- 🎨 **Data Visualization** - Communicating insights through compelling visualizations
+- Data Analysis: Uncovering patterns and trends in complex datasets
+- Business Intelligence: Creating dashboards and reports for informed decision-making
+- Python Programming:  Building data analysis scripts and automation tools
+- SQL Development:  Designing databases and writing efficient queries
+- Data Visualization:  Communicating insights through compelling visualizations
 
 ## My Approach
 
@@ -33,24 +33,24 @@ I specialize in:
 
 ## Skills & Expertise
 
-### Technical Skills
+Technical Skills
 - Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)
-- SQL (PostgreSQL, MySQL, T-SQL)
+- SQL (PostgreSQL, MySQL)
 - Power BI Dashboard Development
 - Advanced Excel Analysis
 - Data Visualization
 - Statistical Analysis
 
-### Soft Skills
+ Soft Skills
 - Problem-solving
 - Communication
 - Data storytelling
 - Critical thinking
 - Project management
 
-## Career Goals
+ Career Goals
 
-[Add your career aspirations and goals]
+[]
 
 ## Interests & Learning
 
@@ -61,13 +61,13 @@ I specialize in:
 
 ## Connect With Me
 
-- **GitHub**: [@sedrackbisogho85-jpg](https://github.com/sedrackbisogho85-jpg)
-- **Email**: [Your Email Address]
-- **LinkedIn**: [Your LinkedIn Profile]
-- **Portfolio**: [This Repository](https://github.com/sedrackbisogho85-jpg/Sedrack-Data-Science-portfolio)
+- GitHub: [@sedrackbisogho85-jpg](https://github.com/sedrackbisogho85-jpg)
+- Email: [sedrackbisogho85gmail.com]
+- LinkedIn: [Bisogo sedrack]
+- Portfolio: [This Repository](https://github.com/sedrackbisogho85-jpg/Sedrack-Data-Science-portfolio)
 
 ---
 
-**Let's collaborate!** If you have interesting data challenges or would like to discuss data science, feel free to reach out.
+Let's collaborate! If you have interesting data challenges or would like to discuss data science, feel free to reach out.
 
-**Last Updated**: July 2026
+
