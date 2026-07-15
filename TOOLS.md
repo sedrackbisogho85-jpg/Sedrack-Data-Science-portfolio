@@ -1,4 +1,4 @@
-# 🛠️ Tools & Technologies
+ Tools & Technologies
 
 This document outlines the tools and technologies I use for data science and analytics projects.
 
@@ -23,7 +23,6 @@ This document outlines the tools and technologies I use for data science and ana
 ### Power BI
 - Dashboard development
 - Data modeling
-- DAX formulas
 - Real-time reporting
 
 ### Excel
@@ -65,4 +64,4 @@ This document outlines the tools and technologies I use for data science and ana
 
 ---
 
-**Last Updated**: July 2026
+
